@@ -38,8 +38,8 @@ AS_LIBTOOL(GST, 502, 0, 502)
 
 
 dnl *** required versions of GStreamer stuff ***
-GST_REQ=1.5.2.1
-GSTPB_REQ=1.5.2.1
+GST_REQ=1.4.5
+GSTPB_REQ=1.4.5
 
 
 AG_GST_CHECK_GST($GST_API_VERSION, [$GST_REQ], yes)
