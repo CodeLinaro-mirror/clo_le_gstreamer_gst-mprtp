@@ -114,8 +114,11 @@ packetsrcvqueue_init (PacketsRcvQueue * this)
   this->packets = g_queue_new();
 
   this->desired_framenum = 1;
-  this->high_watermark = .01 * GST_SECOND;
-  this->low_watermark =  .04 * GST_SECOND;
+  //fix this watermark bug which causing rcv packet drop
+  this->high_watermark = 0;
+  this->low_watermark = 0;
+  //this->high_watermark = .01 * GST_SECOND;
+  //this->low_watermark =  .04 * GST_SECOND;
   this->spread_factor = 2.;
 
 }

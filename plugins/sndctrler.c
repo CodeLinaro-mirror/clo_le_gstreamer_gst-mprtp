@@ -315,7 +315,9 @@ void sndctrler_change_controlling_mode(SndController * this,
       _change_controlling_mode(subflow, controlling_mode);
     }
     if(enable_fec && subflow->controlling_mode == 2){
-      *enable_fec = TRUE;
+        // Disable it for now because of the segment fault
+        *enable_fec = FALSE;
+       //*enable_fec = TRUE;
     }
   }
   THIS_WRITEUNLOCK (this);
